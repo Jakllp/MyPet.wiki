@@ -1,6 +1,6 @@
 You wanna help or just wanna build it yourself? Great!
 
-Here's how to do it:
+Here's how to do it
 
 ## Prerequisites
 - Make sure you have maven installed (most IDEs support it in some way but you can also use the command-line/powershell/shell)
