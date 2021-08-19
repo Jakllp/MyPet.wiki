@@ -14,5 +14,5 @@ Here's how to do it
 
 ## For Devs
 After building the entire plugin once you can technically just build the parts you updated.
-If you worked on the API then you probably want to build everything (also to see if you broke dependencies in older versions) with "mvn clean package"
+If you worked on the API then you probably want to build everything (also to see if you broke dependencies in older versions) with `mvn clean package`
 If you only changed code in the 1_17_R1 module you can just run: `mvn clean package -rf :mypet-compat-v1_17_R1` to only build the 1.17 module and pack the plugin.
