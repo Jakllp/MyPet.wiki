@@ -10,4 +10,4 @@ Here's how to do it
 
 ## Building (if not done by your IDE)
 1. Open your command-line of choice in the MyPet-Folder
-1. Execute `mvn clean package` - This will build all modules and pack them
+1. Execute `mvn clean install` - This will build all modules and pack them
